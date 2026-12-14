@@ -87,9 +87,7 @@ Wazuh logged 206 alerts for the Kali agent within 24 hours, including 6 authenti
 
 **Configuration assessment:** most of the 206 alerts were SCA results from Wazuh's automatic CIS Distribution Independent Linux benchmark scan of Kali, tagged to PCI DSS 2.2.
 
-*\[Screenshot: MITRE ATT&CK dashboard for Kali (001)\]*
 
-*\[Screenshot: Threat Hunting dashboard for Kali (001)\]*
 
 ## Analyst takeaways
 
